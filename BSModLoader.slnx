@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BladeStrangersRollback.vcxproj" Id="c72d8c1a-8d48-42bb-b2c5-c9f3bdcc9cbc" />
+</Solution>
